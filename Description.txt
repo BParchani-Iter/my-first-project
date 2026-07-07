@@ -1,0 +1,4 @@
+Project Name: My First Project
+
+This repo was created to practice Git and GitHub
+So far, in my training, we have covered Java and Database basics.
